@@ -1046,6 +1046,11 @@
     render();
   }
 
+  // Always open at the top so the helper bar below the screen stays hidden.
+  if ('scrollRestoration' in window.history) {
+    window.history.scrollRestoration = 'manual';
+  }
+
   init();
 
   if ('serviceWorker' in navigator) {

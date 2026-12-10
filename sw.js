@@ -25,7 +25,8 @@ const PRECACHE_URLS = [
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME)
-      .then((cache) => cache.addAll(PRECACHE_URLS))
+      // 'reload' skips the HTTP cache (GitHub Pages: max-age=600) so the offline copy is current.
+      .then((cache) => cache.addAll(PRECACHE_URLS.map((url) => new Request(url, { cache: 'reload' }))))
       .then(() => self.skipWaiting()),
   );
 });
@@ -56,7 +57,8 @@ self.addEventListener('fetch', (event) => {
   const { request } = event;
   if (request.method !== 'GET' || new URL(request.url).origin !== self.location.origin) return;
 
-  const network = fetch(request);
+  // 'no-cache' revalidates with the server (cheap 304s), so a new deploy shows up on the next launch.
+  const network = fetch(request, { cache: 'no-cache' });
 
   // Registered before respondWith() so the clone happens before the page reads the body.
   event.waitUntil(
