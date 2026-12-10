@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="956" viewBox="0 0 1240 956" fill="none">
+  <title>iCondo — Booking Successful (Master Design File)</title>
+  <rect id="Canvas Background" x="0" y="0" width="1240" height="956" fill="#EEF1F5"/>
+
+  <g id="Board Header">
+    <text x="56" y="42" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#262626">iCondo — Facility Booking Confirmation</text>
+    <text x="1184" y="42" text-anchor="end" font-family="Roboto, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#5C6672">Editable Vector Design File  •  Artboards: 360 × 810 dp  •  Font: Montserrat</text>
+    <line x1="56" y1="56" x2="1184" y2="56" stroke="#D8DEE6" stroke-width="1"/>
+  </g>
+
+  <g id="Frame Labels" font-family="Roboto, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" fill="#5C6672">
+    <text x="56" y="84">01 / Booking Successful — Gym  (360 × 810)</text>
+    <text x="464" y="84">02 / Booking Successful — Tennis  (360 × 810)</text>
+    <text x="872" y="84">Design Tokens &amp; Vector Icons</text>
+  </g>
+
+  <rect id="Frame Border / Gym" x="55.5" y="95.5" width="361" height="811" fill="none" stroke="#D8DEE6" stroke-width="1"/>
+  <g id="01 / Booking Successful - Gym">
+    <rect id="Screen Background" x="56" y="96" width="360" height="810" fill="#FFFFFF"/>
+
+    <g id="Status Bar">
+      <rect id="Status Bar Background" x="56" y="96" width="360" height="52" fill="#FFFFFF"/>
+      <text id="Status Time" x="84" y="130" font-family="Roboto, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="500" fill="#000000">8:44</text>
+      <g id="Status Icons Right">
+        <g id="Icon / Signal" fill="#000000">
+          <rect x="322" y="127.2" width="2.2" height="3.8" rx="1.1"/>
+          <rect x="326" y="124.8" width="2.2" height="6.2" rx="1.1"/>
+          <rect x="330" y="122.2" width="2.2" height="8.8" rx="1.1"/>
+          <rect x="334" y="119.5" width="2.2" height="11.5" rx="1.1"/>
+        </g>
+        <g id="Icon / Wi-Fi" fill="none" stroke="#000000" stroke-width="1.9" stroke-linecap="round">
+          <path d="M342.2 123 A10.2 10.2 0 0 1 356.8 123"/>
+          <path d="M345.2 126.4 A6.2 6.2 0 0 1 353.8 126.4"/>
+          <circle cx="349.5" cy="129.8" r="1.35" fill="#000000" stroke="none"/>
+        </g>
+        <g id="Icon / Battery">
+          <rect id="Battery Track" x="362.5" y="119.2" width="23" height="12.2" rx="3.4" fill="#CCCCCC"/>
+          <path id="Battery Level" d="M365.9 119.2 H370.8 V131.4 H365.9 A3.4 3.4 0 0 1 362.5 128 V122.6 A3.4 3.4 0 0 1 365.9 119.2 Z" fill="#000000"/>
+          <rect id="Battery Cap" x="386.2" y="122.6" width="1.8" height="5.4" rx="0.9" fill="#CCCCCC"/>
+        </g>
+      </g>
+    </g>
+
+    <g id="Header">
+      <rect id="Header Area" x="56" y="148" width="360" height="68" fill="#FFFFFF" fill-opacity="0"/>
+    <g id="Icon / Back Arrow" fill="none" stroke="#5BC6CC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="73.5" y1="184" x2="90" y2="184"/>
+      <polyline points="81.25,175.25 73,184 81.25,192.75"/>
+    </g>
+      <text id="Header Title" x="397" y="189.5" text-anchor="end" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="500" fill="#262626">gym</text>
+    </g>
+
+    <g id="Success Banner">
+      <rect id="Banner Dashed Border" x="84" y="224" width="304" height="82" rx="6" ry="6" fill="none" stroke="#5BC6CC" stroke-width="2" stroke-dasharray="3.1 6.1" stroke-linecap="round"/>
+      <rect id="Banner Inner Card" x="93" y="233" width="286" height="64" rx="4" ry="4" fill="#DFF4F7"/>
+      <text id="Banner Heading" x="236" y="259.5" text-anchor="middle" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="600" fill="#262626">BOOKING SUCCESSFUL</text>
+      <text id="Banner Subheading" x="236" y="284.5" text-anchor="middle" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="600" fill="#262626">Have Fun!</text>
+    </g>
+
+    <g id="Booking Section">
+      <text id="Section Label / BOOKING" x="84" y="335" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0.2" fill="#5BC6CC">BOOKING</text>
+    <g id="Icon / Calendar">
+      <path id="Icon / Calendar Frame" fill-rule="evenodd" clip-rule="evenodd" d="M90.75 357.25 H93.13 V355.67 A3.17 3.17 0 0 1 99.47 355.67 V357.25 H103.43 V355.67 A3.17 3.17 0 0 1 109.77 355.67 V357.25 H113.73 V355.67 A3.17 3.17 0 0 1 120.07 355.67 V357.25 H122.45 A4.75 4.75 0 0 1 127.2 362.01 V394.49 A4.75 4.75 0 0 1 122.45 399.25 H90.75 A4.75 4.75 0 0 1 86 394.49 V362.01 A4.75 4.75 0 0 1 90.75 357.25 Z M90.99 366.29 H122.21 A1.43 1.43 0 0 1 123.63 367.71 V394.25 A1.43 1.43 0 0 1 122.21 395.68 H90.99 A1.43 1.43 0 0 1 89.57 394.25 V367.71 A1.43 1.43 0 0 1 90.99 366.29 Z M96.3 355.04 H96.3 A1.43 1.43 0 0 1 97.73 356.46 V362.48 A1.43 1.43 0 0 1 96.3 363.91 H96.3 A1.43 1.43 0 0 1 94.87 362.48 V356.46 A1.43 1.43 0 0 1 96.3 355.04 Z M106.6 355.04 H106.6 A1.43 1.43 0 0 1 108.03 356.46 V362.48 A1.43 1.43 0 0 1 106.6 363.91 H106.6 A1.43 1.43 0 0 1 105.17 362.48 V356.46 A1.43 1.43 0 0 1 106.6 355.04 Z M116.9 355.04 H116.9 A1.43 1.43 0 0 1 118.33 356.46 V362.48 A1.43 1.43 0 0 1 116.9 363.91 H116.9 A1.43 1.43 0 0 1 115.47 362.48 V356.46 A1.43 1.43 0 0 1 116.9 355.04 Z" fill="#5BC6CC"/>
+      <g id="Icon / Calendar Grid">
+        <rect x="92.42" y="371.36" width="5.47" height="5.39" rx="0.52" fill="#5BC6CC"/>
+        <rect x="100.02" y="371.36" width="5.47" height="5.39" rx="0.52" fill="#5BC6CC"/>
+        <rect x="107.71" y="371.36" width="5.47" height="5.39" rx="0.52" fill="#5BC6CC"/>
+        <rect x="115.32" y="371.36" width="5.47" height="5.39" rx="0.52" fill="#5BC6CC"/>
+        <rect x="92.42" y="378.49" width="5.47" height="5.39" rx="0.52" fill="#5BC6CC"/>
+        <rect x="100.02" y="378.49" width="5.47" height="5.39" rx="0.52" fill="#5BC6CC"/>
+        <rect x="107.71" y="378.49" width="5.47" height="5.39" rx="0.52" fill="#5BC6CC"/>
+        <rect x="115.32" y="378.49" width="5.47" height="5.39" rx="0.52" fill="#5BC6CC"/>
+        <rect x="92.42" y="385.62" width="5.47" height="5.39" rx="0.52" fill="#5BC6CC"/>
+        <rect x="100.02" y="385.62" width="5.47" height="5.39" rx="0.52" fill="#5BC6CC"/>
+        <rect x="107.71" y="385.62" width="5.47" height="5.39" rx="0.52" fill="#5BC6CC"/>
+        <rect x="115.32" y="385.62" width="5.47" height="5.39" rx="0.52" fill="#5BC6CC"/>
+      </g>
+    </g>
+      <g id="Booking Details">
+        <text id="Booking Date" x="158" y="368" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" fill="#262626">Thu, 10 Dec 2026</text>
+        <text id="Booking Time" x="158" y="394" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" fill="#262626">07:00 PM - 08:00 PM</text>
+      </g>
+    </g>
+
+    <g id="Facility Section">
+      <text id="Section Label / FACILITY" x="84" y="436.5" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0.2" fill="#5BC6CC">FACILITY</text>
+    <g id="Icon / Facility Gym" fill="none" stroke="#5BC6CC" stroke-width="1.71" stroke-linecap="round" stroke-linejoin="round">
+      <path id="Left Cap" d="M87.72 473.75 H86.3 A2.06 2.06 0 0 0 84.23 475.81 V478.99 A2.06 2.06 0 0 0 86.3 481.05 H87.72"/>
+      <rect id="Left Outer Plate" x="87.72" y="466.3" width="5.55" height="22.21" rx="2.62"/>
+      <rect id="Left Inner Plate" x="93.28" y="463.92" width="5.95" height="26.97" rx="2.93"/>
+      <rect id="Grip Bar" x="99.22" y="473.75" width="14.75" height="7.3"/>
+      <circle id="Grip Accent Dot" cx="103.59" cy="477.4" r="0.83" fill="#5BC6CC" stroke="none"/>
+      <line id="Grip Accent Line" x1="107.08" y1="477.4" x2="113.58" y2="477.4"/>
+      <rect id="Right Inner Plate" x="113.98" y="463.92" width="5.95" height="26.97" rx="2.93"/>
+      <rect id="Right Outer Plate" x="119.92" y="466.3" width="5.55" height="22.21" rx="2.62"/>
+      <path id="Right Cap" d="M125.48 473.75 H126.9 A2.06 2.06 0 0 1 128.97 475.81 V478.99 A2.06 2.06 0 0 1 126.9 481.05 H125.48"/>
+    </g>
+      <g id="Facility Details">
+        <text id="Facility Name" x="158" y="469.5" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" fill="#262626">gym</text>
+        <text id="Facility Slot" x="158" y="495.5" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" fill="#262626">slot 1</text>
+      </g>
+    </g>
+
+    <g id="Bottom CTA Button">
+      <path id="Button Background" d="M56 824 A10 10 0 0 1 66 814 H406 A10 10 0 0 1 416 824 V874 H56 Z" fill="#5BC6CC"/>
+      <g id="Button Content">
+      <g id="Icon / Calendar White">
+        <path id="Icon / Calendar White Frame" fill-rule="evenodd" clip-rule="evenodd" d="M140.25 834.25 H141.62 V833.33 A1.83 1.83 0 0 1 145.28 833.33 V834.25 H147.57 V833.33 A1.83 1.83 0 0 1 151.23 833.33 V834.25 H153.52 V833.33 A1.83 1.83 0 0 1 157.18 833.33 V834.25 H158.55 A2.75 2.75 0 0 1 161.3 836.99 V855.76 A2.75 2.75 0 0 1 158.55 858.5 H140.25 A2.75 2.75 0 0 1 137.5 855.76 V836.99 A2.75 2.75 0 0 1 140.25 834.25 Z M140.38 839.46 H158.42 A0.82 0.82 0 0 1 159.24 840.29 V855.62 A0.82 0.82 0 0 1 158.42 856.44 H140.38 A0.82 0.82 0 0 1 139.56 855.62 V840.29 A0.82 0.82 0 0 1 140.38 839.46 Z M143.45 832.96 H143.45 A0.82 0.82 0 0 1 144.27 833.79 V837.27 A0.82 0.82 0 0 1 143.45 838.09 H143.45 A0.82 0.82 0 0 1 142.63 837.27 V833.79 A0.82 0.82 0 0 1 143.45 832.96 Z M149.4 832.96 H149.4 A0.82 0.82 0 0 1 150.22 833.79 V837.27 A0.82 0.82 0 0 1 149.4 838.09 H149.4 A0.82 0.82 0 0 1 148.58 837.27 V833.79 A0.82 0.82 0 0 1 149.4 832.96 Z M155.35 832.96 H155.35 A0.82 0.82 0 0 1 156.17 833.79 V837.27 A0.82 0.82 0 0 1 155.35 838.09 H155.35 A0.82 0.82 0 0 1 154.53 837.27 V833.79 A0.82 0.82 0 0 1 155.35 832.96 Z" fill="#FFFFFF"/>
+        <g id="Icon / Calendar White Grid">
+          <rect x="141.21" y="842.39" width="3.16" height="3.11" rx="0.3" fill="#FFFFFF"/>
+          <rect x="145.6" y="842.39" width="3.16" height="3.11" rx="0.3" fill="#FFFFFF"/>
+          <rect x="150.04" y="842.39" width="3.16" height="3.11" rx="0.3" fill="#FFFFFF"/>
+          <rect x="154.43" y="842.39" width="3.16" height="3.11" rx="0.3" fill="#FFFFFF"/>
+          <rect x="141.21" y="846.51" width="3.16" height="3.11" rx="0.3" fill="#FFFFFF"/>
+          <rect x="145.6" y="846.51" width="3.16" height="3.11" rx="0.3" fill="#FFFFFF"/>
+          <rect x="150.04" y="846.51" width="3.16" height="3.11" rx="0.3" fill="#FFFFFF"/>
+          <rect x="154.43" y="846.51" width="3.16" height="3.11" rx="0.3" fill="#FFFFFF"/>
+          <rect x="141.21" y="850.63" width="3.16" height="3.11" rx="0.3" fill="#FFFFFF"/>
+          <rect x="145.6" y="850.63" width="3.16" height="3.11" rx="0.3" fill="#FFFFFF"/>
+          <rect x="150.04" y="850.63" width="3.16" height="3.11" rx="0.3" fill="#FFFFFF"/>
+          <rect x="154.43" y="850.63" width="3.16" height="3.11" rx="0.3" fill="#FFFFFF"/>
+        </g>
+      </g>
+        <text id="Button Label" x="172" y="851" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="600" fill="#FFFFFF">add to calendar</text>
+      </g>
+    </g>
+
+    <g id="Navigation Bar">
+      <rect id="Navigation Bar Background" x="56" y="874" width="360" height="32" fill="#FFFFFF"/>
+      <rect id="Gesture Indicator" x="188.5" y="889" width="95" height="3.5" rx="1.75" fill="#686868"/>
+    </g>
+  </g>
+
+  <rect id="Frame Border / Tennis" x="463.5" y="95.5" width="361" height="811" fill="none" stroke="#D8DEE6" stroke-width="1"/>
+  <g id="02 / Booking Successful - Tennis">
+    <rect id="Screen Background" x="464" y="96" width="360" height="810" fill="#FFFFFF"/>
+
+    <g id="Status Bar">
+      <rect id="Status Bar Background" x="464" y="96" width="360" height="52" fill="#FFFFFF"/>
+      <text id="Status Time" x="492" y="130" font-family="Roboto, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="500" fill="#000000">8:44</text>
+      <g id="Status Icons Right">
+        <g id="Icon / Signal" fill="#000000">
+          <rect x="730" y="127.2" width="2.2" height="3.8" rx="1.1"/>
+          <rect x="734" y="124.8" width="2.2" height="6.2" rx="1.1"/>
+          <rect x="738" y="122.2" width="2.2" height="8.8" rx="1.1"/>
+          <rect x="742" y="119.5" width="2.2" height="11.5" rx="1.1"/>
+        </g>
+        <g id="Icon / Wi-Fi" fill="none" stroke="#000000" stroke-width="1.9" stroke-linecap="round">
+          <path d="M750.2 123 A10.2 10.2 0 0 1 764.8 123"/>
+          <path d="M753.2 126.4 A6.2 6.2 0 0 1 761.8 126.4"/>
+          <circle cx="757.5" cy="129.8" r="1.35" fill="#000000" stroke="none"/>
+        </g>
+        <g id="Icon / Battery">
+          <rect id="Battery Track" x="770.5" y="119.2" width="23" height="12.2" rx="3.4" fill="#CCCCCC"/>
+          <path id="Battery Level" d="M773.9 119.2 H778.8 V131.4 H773.9 A3.4 3.4 0 0 1 770.5 128 V122.6 A3.4 3.4 0 0 1 773.9 119.2 Z" fill="#000000"/>
+          <rect id="Battery Cap" x="794.2" y="122.6" width="1.8" height="5.4" rx="0.9" fill="#CCCCCC"/>
+        </g>
+      </g>
+    </g>
+
+    <g id="Header">
+      <rect id="Header Area" x="464" y="148" width="360" height="68" fill="#FFFFFF" fill-opacity="0"/>
+    <g id="Icon / Back Arrow" fill="none" stroke="#5BC6CC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="481.5" y1="184" x2="498" y2="184"/>
+      <polyline points="489.25,175.25 481,184 489.25,192.75"/>
+    </g>
+      <text id="Header Title" x="805" y="189.5" text-anchor="end" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="500" fill="#262626">tennis</text>
+    </g>
+
+    <g id="Success Banner">
+      <rect id="Banner Dashed Border" x="492" y="224" width="304" height="82" rx="6" ry="6" fill="none" stroke="#5BC6CC" stroke-width="2" stroke-dasharray="3.1 6.1" stroke-linecap="round"/>
+      <rect id="Banner Inner Card" x="501" y="233" width="286" height="64" rx="4" ry="4" fill="#DFF4F7"/>
+      <text id="Banner Heading" x="644" y="259.5" text-anchor="middle" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="600" fill="#262626">BOOKING SUCCESSFUL</text>
+      <text id="Banner Subheading" x="644" y="284.5" text-anchor="middle" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="600" fill="#262626">Have Fun!</text>
+    </g>
+
+    <g id="Booking Section">
+      <text id="Section Label / BOOKING" x="492" y="335" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0.2" fill="#5BC6CC">BOOKING</text>
+    <g id="Icon / Calendar">
+      <path id="Icon / Calendar Frame" fill-rule="evenodd" clip-rule="evenodd" d="M498.75 357.25 H501.13 V355.67 A3.17 3.17 0 0 1 507.47 355.67 V357.25 H511.43 V355.67 A3.17 3.17 0 0 1 517.77 355.67 V357.25 H521.73 V355.67 A3.17 3.17 0 0 1 528.07 355.67 V357.25 H530.45 A4.75 4.75 0 0 1 535.2 362.01 V394.49 A4.75 4.75 0 0 1 530.45 399.25 H498.75 A4.75 4.75 0 0 1 494 394.49 V362.01 A4.75 4.75 0 0 1 498.75 357.25 Z M498.99 366.29 H530.21 A1.43 1.43 0 0 1 531.63 367.71 V394.25 A1.43 1.43 0 0 1 530.21 395.68 H498.99 A1.43 1.43 0 0 1 497.57 394.25 V367.71 A1.43 1.43 0 0 1 498.99 366.29 Z M504.3 355.04 H504.3 A1.43 1.43 0 0 1 505.73 356.46 V362.48 A1.43 1.43 0 0 1 504.3 363.91 H504.3 A1.43 1.43 0 0 1 502.87 362.48 V356.46 A1.43 1.43 0 0 1 504.3 355.04 Z M514.6 355.04 H514.6 A1.43 1.43 0 0 1 516.03 356.46 V362.48 A1.43 1.43 0 0 1 514.6 363.91 H514.6 A1.43 1.43 0 0 1 513.17 362.48 V356.46 A1.43 1.43 0 0 1 514.6 355.04 Z M524.9 355.04 H524.9 A1.43 1.43 0 0 1 526.33 356.46 V362.48 A1.43 1.43 0 0 1 524.9 363.91 H524.9 A1.43 1.43 0 0 1 523.47 362.48 V356.46 A1.43 1.43 0 0 1 524.9 355.04 Z" fill="#5BC6CC"/>
+      <g id="Icon / Calendar Grid">
+        <rect x="500.42" y="371.36" width="5.47" height="5.39" rx="0.52" fill="#5BC6CC"/>
+        <rect x="508.02" y="371.36" width="5.47" height="5.39" rx="0.52" fill="#5BC6CC"/>
+        <rect x="515.71" y="371.36" width="5.47" height="5.39" rx="0.52" fill="#5BC6CC"/>
+        <rect x="523.32" y="371.36" width="5.47" height="5.39" rx="0.52" fill="#5BC6CC"/>
+        <rect x="500.42" y="378.49" width="5.47" height="5.39" rx="0.52" fill="#5BC6CC"/>
+        <rect x="508.02" y="378.49" width="5.47" height="5.39" rx="0.52" fill="#5BC6CC"/>
+        <rect x="515.71" y="378.49" width="5.47" height="5.39" rx="0.52" fill="#5BC6CC"/>
+        <rect x="523.32" y="378.49" width="5.47" height="5.39" rx="0.52" fill="#5BC6CC"/>
+        <rect x="500.42" y="385.62" width="5.47" height="5.39" rx="0.52" fill="#5BC6CC"/>
+        <rect x="508.02" y="385.62" width="5.47" height="5.39" rx="0.52" fill="#5BC6CC"/>
+        <rect x="515.71" y="385.62" width="5.47" height="5.39" rx="0.52" fill="#5BC6CC"/>
+        <rect x="523.32" y="385.62" width="5.47" height="5.39" rx="0.52" fill="#5BC6CC"/>
+      </g>
+    </g>
+      <g id="Booking Details">
+        <text id="Booking Date" x="566" y="368" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" fill="#262626">Fri, 11 Dec 2026</text>
+        <text id="Booking Time" x="566" y="394" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" fill="#262626">06:00 PM - 07:00 PM</text>
+      </g>
+    </g>
+
+    <g id="Facility Section">
+      <text id="Section Label / FACILITY" x="492" y="436.5" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0.2" fill="#5BC6CC">FACILITY</text>
+    <g id="Icon / Facility Tennis" stroke="#5BC6CC" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round">
+      <g id="Tennis Racket" fill="none">
+        <path id="Racket Frame" d="M492.84 495.01 L503.1 484.75 C505.8 482.05 502.94 475.61 503.8 471.53 A17.29 15.86 -45 1 1 520.47 488.2 C516.39 489.06 509.95 486.2 507.25 488.9 L496.99 499.16 A1.11 1.11 -45 0 1 495.42 499.16 L492.84 496.58 A1.11 1.11 -45 0 1 492.84 495.01 Z"/>
+        <ellipse id="String Bed Rim" cx="520.32" cy="471.68" rx="13.09" ry="11.82" transform="rotate(-45 520.32 471.68)"/>
+        <g id="Racket Strings" stroke-width="1.47">
+          <line x1="508.03" y1="475" x2="523.64" y2="459.39"/>
+          <line x1="511.07" y1="480.93" x2="529.57" y2="462.43"/>
+          <line x1="517" y1="483.97" x2="532.61" y2="468.36"/>
+          <line x1="508.42" y1="469.2" x2="522.8" y2="483.58"/>
+          <line x1="511.96" y1="463.32" x2="528.68" y2="480.04"/>
+          <line x1="517.84" y1="459.78" x2="532.22" y2="474.16"/>
+        </g>
+        <line id="Grip Collar Lower" x1="499.07" y1="488.78" x2="503.22" y2="492.93"/>
+        <line id="Grip Collar Upper" x1="501.42" y1="486.43" x2="505.57" y2="490.58"/>
+      </g>
+      <g id="Tennis Ball">
+        <circle id="Ball Body" cx="509.29" cy="461.06" r="5.39" fill="#FFFFFF"/>
+        <path id="Ball Seam" d="M504.13 460.43 C507.4 459.95 511.17 462.17 514.44 461.7" fill="none"/>
+      </g>
+    </g>
+      <g id="Facility Details">
+        <text id="Facility Name" x="566" y="469.5" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" fill="#262626">tennis</text>
+        <text id="Facility Slot" x="566" y="495.5" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" fill="#262626">court 1</text>
+      </g>
+    </g>
+
+    <g id="Bottom CTA Button">
+      <path id="Button Background" d="M464 824 A10 10 0 0 1 474 814 H814 A10 10 0 0 1 824 824 V874 H464 Z" fill="#5BC6CC"/>
+      <g id="Button Content">
+      <g id="Icon / Calendar White">
+        <path id="Icon / Calendar White Frame" fill-rule="evenodd" clip-rule="evenodd" d="M548.25 834.25 H549.62 V833.33 A1.83 1.83 0 0 1 553.28 833.33 V834.25 H555.57 V833.33 A1.83 1.83 0 0 1 559.23 833.33 V834.25 H561.52 V833.33 A1.83 1.83 0 0 1 565.18 833.33 V834.25 H566.55 A2.75 2.75 0 0 1 569.3 836.99 V855.76 A2.75 2.75 0 0 1 566.55 858.5 H548.25 A2.75 2.75 0 0 1 545.5 855.76 V836.99 A2.75 2.75 0 0 1 548.25 834.25 Z M548.38 839.46 H566.42 A0.82 0.82 0 0 1 567.24 840.29 V855.62 A0.82 0.82 0 0 1 566.42 856.44 H548.38 A0.82 0.82 0 0 1 547.56 855.62 V840.29 A0.82 0.82 0 0 1 548.38 839.46 Z M551.45 832.96 H551.45 A0.82 0.82 0 0 1 552.27 833.79 V837.27 A0.82 0.82 0 0 1 551.45 838.09 H551.45 A0.82 0.82 0 0 1 550.63 837.27 V833.79 A0.82 0.82 0 0 1 551.45 832.96 Z M557.4 832.96 H557.4 A0.82 0.82 0 0 1 558.22 833.79 V837.27 A0.82 0.82 0 0 1 557.4 838.09 H557.4 A0.82 0.82 0 0 1 556.58 837.27 V833.79 A0.82 0.82 0 0 1 557.4 832.96 Z M563.35 832.96 H563.35 A0.82 0.82 0 0 1 564.17 833.79 V837.27 A0.82 0.82 0 0 1 563.35 838.09 H563.35 A0.82 0.82 0 0 1 562.53 837.27 V833.79 A0.82 0.82 0 0 1 563.35 832.96 Z" fill="#FFFFFF"/>
+        <g id="Icon / Calendar White Grid">
+          <rect x="549.21" y="842.39" width="3.16" height="3.11" rx="0.3" fill="#FFFFFF"/>
+          <rect x="553.6" y="842.39" width="3.16" height="3.11" rx="0.3" fill="#FFFFFF"/>
+          <rect x="558.04" y="842.39" width="3.16" height="3.11" rx="0.3" fill="#FFFFFF"/>
+          <rect x="562.43" y="842.39" width="3.16" height="3.11" rx="0.3" fill="#FFFFFF"/>
+          <rect x="549.21" y="846.51" width="3.16" height="3.11" rx="0.3" fill="#FFFFFF"/>
+          <rect x="553.6" y="846.51" width="3.16" height="3.11" rx="0.3" fill="#FFFFFF"/>
+          <rect x="558.04" y="846.51" width="3.16" height="3.11" rx="0.3" fill="#FFFFFF"/>
+          <rect x="562.43" y="846.51" width="3.16" height="3.11" rx="0.3" fill="#FFFFFF"/>
+          <rect x="549.21" y="850.63" width="3.16" height="3.11" rx="0.3" fill="#FFFFFF"/>
+          <rect x="553.6" y="850.63" width="3.16" height="3.11" rx="0.3" fill="#FFFFFF"/>
+          <rect x="558.04" y="850.63" width="3.16" height="3.11" rx="0.3" fill="#FFFFFF"/>
+          <rect x="562.43" y="850.63" width="3.16" height="3.11" rx="0.3" fill="#FFFFFF"/>
+        </g>
+      </g>
+        <text id="Button Label" x="580" y="851" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="600" fill="#FFFFFF">add to calendar</text>
+      </g>
+    </g>
+
+    <g id="Navigation Bar">
+      <rect id="Navigation Bar Background" x="464" y="874" width="360" height="32" fill="#FFFFFF"/>
+      <rect id="Gesture Indicator" x="596.5" y="889" width="95" height="3.5" rx="1.75" fill="#686868"/>
+    </g>
+  </g>
+
+  <g id="Design Tokens Panel">
+    <rect x="872" y="96" width="312" height="810" rx="8" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1"/>
+
+    <text x="896" y="136" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#5BC6CC">COLOR PALETTE</text>
+    <line x1="896" y1="146" x2="1160" y2="146" stroke="#D8DEE6" stroke-width="1"/>
+    <g id="Swatch / Primary Teal">
+      <rect x="896" y="166" width="36" height="36" rx="8" fill="#5BC6CC"/>
+      <text x="944" y="181" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#262626">Primary Teal</text>
+      <text x="1160" y="181" text-anchor="end" font-family="Roboto, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#5C6672">#5BC6CC</text>
+      <text x="944" y="197" font-family="Roboto, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#5C6672">CTA, icons, labels, border</text>
+    </g>
+    <g id="Swatch / Banner Tint">
+      <rect x="896" y="214" width="36" height="36" rx="8" fill="#DFF4F7" stroke="#D8DEE6" stroke-width="1"/>
+      <text x="944" y="229" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#262626">Banner Tint</text>
+      <text x="1160" y="229" text-anchor="end" font-family="Roboto, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#5C6672">#DFF4F7</text>
+      <text x="944" y="245" font-family="Roboto, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#5C6672">Success card fill (~20% teal)</text>
+    </g>
+    <g id="Swatch / Primary Text">
+      <rect x="896" y="262" width="36" height="36" rx="8" fill="#262626"/>
+      <text x="944" y="277" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#262626">Primary Text</text>
+      <text x="1160" y="277" text-anchor="end" font-family="Roboto, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#5C6672">#262626</text>
+      <text x="944" y="293" font-family="Roboto, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#5C6672">Titles, banner &amp; body copy</text>
+    </g>
+    <g id="Swatch / Surface White">
+      <rect x="896" y="310" width="36" height="36" rx="8" fill="#FFFFFF" stroke="#D8DEE6" stroke-width="1"/>
+      <text x="944" y="325" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#262626">Surface White</text>
+      <text x="1160" y="325" text-anchor="end" font-family="Roboto, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#5C6672">#FFFFFF</text>
+      <text x="944" y="341" font-family="Roboto, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#5C6672">Page background &amp; CTA text</text>
+    </g>
+    <g id="Swatch / Gesture Pill">
+      <rect x="896" y="358" width="36" height="36" rx="8" fill="#686868"/>
+      <text x="944" y="373" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#262626">Gesture Pill</text>
+      <text x="1160" y="373" text-anchor="end" font-family="Roboto, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#5C6672">#686868</text>
+      <text x="944" y="389" font-family="Roboto, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#5C6672">System navigation indicator</text>
+    </g>
+
+    <text x="896" y="426" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#5BC6CC">TYPOGRAPHY (MONTSERRAT)</text>
+    <line x1="896" y1="436" x2="1160" y2="436" stroke="#D8DEE6" stroke-width="1"/>
+    <g id="Type / Banner Title">
+      <text x="896" y="458" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#262626">Banner Title</text>
+      <text x="1160" y="458" text-anchor="end" font-family="Roboto, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#5C6672">20 px / SemiBold (600)</text>
+      <text x="896" y="474" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#5C6672">BOOKING SUCCESSFUL</text>
+    </g>
+    <g id="Type / Header Title">
+      <text x="896" y="496" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#262626">Header Title</text>
+      <text x="1160" y="496" text-anchor="end" font-family="Roboto, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#5C6672">20 px / Medium (500)</text>
+      <text x="896" y="512" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#5C6672">gym / tennis</text>
+    </g>
+    <g id="Type / CTA Button">
+      <text x="896" y="534" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#262626">CTA Button</text>
+      <text x="1160" y="534" text-anchor="end" font-family="Roboto, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#5C6672">19 px / SemiBold (600)</text>
+      <text x="896" y="550" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#5C6672">add to calendar</text>
+    </g>
+    <g id="Type / Section Label">
+      <text x="896" y="572" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#262626">Section Label</text>
+      <text x="1160" y="572" text-anchor="end" font-family="Roboto, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#5C6672">16 px / SemiBold (600)</text>
+      <text x="896" y="588" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#5C6672">BOOKING / FACILITY</text>
+    </g>
+    <g id="Type / Body Content">
+      <text x="896" y="610" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600" fill="#262626">Body Content</text>
+      <text x="1160" y="610" text-anchor="end" font-family="Roboto, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#5C6672">16 px / Medium (500)</text>
+      <text x="896" y="626" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#5C6672">Thu, 10 Dec 2026</text>
+    </g>
+
+    <text x="896" y="666" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#5BC6CC">VECTOR ICONS</text>
+    <line x1="896" y1="676" x2="1160" y2="676" stroke="#D8DEE6" stroke-width="1"/>
+    <g id="Asset / Back Arrow" fill="none" stroke="#5BC6CC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="917" y1="709" x2="934" y2="709"/>
+      <polyline points="925,700 916.5,709 925,718"/>
+    </g>
+    <g id="Asset / Calendar">
+      <path id="Asset / Calendar Frame" fill-rule="evenodd" clip-rule="evenodd" d="M985.58 694.58 H987.37 V693.38 A2.38 2.38 0 0 1 992.13 693.38 V694.58 H995.12 V693.38 A2.38 2.38 0 0 1 999.88 693.38 V694.58 H1002.87 V693.38 A2.38 2.38 0 0 1 1007.63 693.38 V694.58 H1009.42 A3.58 3.58 0 0 1 1013 698.15 V722.6 A3.58 3.58 0 0 1 1009.42 726.17 H985.58 A3.58 3.58 0 0 1 982 722.6 V698.15 A3.58 3.58 0 0 1 985.58 694.58 Z M985.76 701.37 H1009.24 A1.07 1.07 0 0 1 1010.32 702.45 V722.42 A1.07 1.07 0 0 1 1009.24 723.49 H985.76 A1.07 1.07 0 0 1 984.68 722.42 V702.45 A1.07 1.07 0 0 1 985.76 701.37 Z M989.75 692.91 H989.75 A1.07 1.07 0 0 1 990.82 693.98 V698.51 A1.07 1.07 0 0 1 989.75 699.58 H989.75 A1.07 1.07 0 0 1 988.68 698.51 V693.98 A1.07 1.07 0 0 1 989.75 692.91 Z M997.5 692.91 H997.5 A1.07 1.07 0 0 1 998.57 693.98 V698.51 A1.07 1.07 0 0 1 997.5 699.58 H997.5 A1.07 1.07 0 0 1 996.43 698.51 V693.98 A1.07 1.07 0 0 1 997.5 692.91 Z M1005.25 692.91 H1005.25 A1.07 1.07 0 0 1 1006.32 693.98 V698.51 A1.07 1.07 0 0 1 1005.25 699.58 H1005.25 A1.07 1.07 0 0 1 1004.18 698.51 V693.98 A1.07 1.07 0 0 1 1005.25 692.91 Z" fill="#5BC6CC"/>
+      <g id="Asset / Calendar Grid">
+        <rect x="986.83" y="705.19" width="4.11" height="4.05" rx="0.39" fill="#5BC6CC"/>
+        <rect x="992.55" y="705.19" width="4.11" height="4.05" rx="0.39" fill="#5BC6CC"/>
+        <rect x="998.33" y="705.19" width="4.11" height="4.05" rx="0.39" fill="#5BC6CC"/>
+        <rect x="1004.06" y="705.19" width="4.11" height="4.05" rx="0.39" fill="#5BC6CC"/>
+        <rect x="986.83" y="710.55" width="4.11" height="4.05" rx="0.39" fill="#5BC6CC"/>
+        <rect x="992.55" y="710.55" width="4.11" height="4.05" rx="0.39" fill="#5BC6CC"/>
+        <rect x="998.33" y="710.55" width="4.11" height="4.05" rx="0.39" fill="#5BC6CC"/>
+        <rect x="1004.06" y="710.55" width="4.11" height="4.05" rx="0.39" fill="#5BC6CC"/>
+        <rect x="986.83" y="715.92" width="4.11" height="4.05" rx="0.39" fill="#5BC6CC"/>
+        <rect x="992.55" y="715.92" width="4.11" height="4.05" rx="0.39" fill="#5BC6CC"/>
+        <rect x="998.33" y="715.92" width="4.11" height="4.05" rx="0.39" fill="#5BC6CC"/>
+        <rect x="1004.06" y="715.92" width="4.11" height="4.05" rx="0.39" fill="#5BC6CC"/>
+      </g>
+    </g>
+    <g id="Asset / Gym" fill="none" stroke="#5BC6CC" stroke-width="1.41" stroke-linecap="round" stroke-linejoin="round">
+      <path id="Left Cap" d="M1046.41 705.99 H1045.23 A1.7 1.7 0 0 0 1043.52 707.69 V710.31 A1.7 1.7 0 0 0 1045.23 712.01 H1046.41"/>
+      <rect id="Left Outer Plate" x="1046.41" y="699.83" width="4.59" height="18.34" rx="2.16"/>
+      <rect id="Left Inner Plate" x="1050.99" y="697.86" width="4.91" height="22.28" rx="2.42"/>
+      <rect id="Grip Bar" x="1055.91" y="705.99" width="12.19" height="6.03"/>
+      <circle id="Grip Accent Dot" cx="1059.51" cy="709" r="0.69" fill="#5BC6CC" stroke="none"/>
+      <line id="Grip Accent Line" x1="1062.39" y1="709" x2="1067.77" y2="709"/>
+      <rect id="Right Inner Plate" x="1068.09" y="697.86" width="4.91" height="22.28" rx="2.42"/>
+      <rect id="Right Outer Plate" x="1073.01" y="699.83" width="4.59" height="18.34" rx="2.16"/>
+      <path id="Right Cap" d="M1077.59 705.99 H1078.77 A1.7 1.7 0 0 1 1080.48 707.69 V710.31 A1.7 1.7 0 0 1 1078.77 712.01 H1077.59"/>
+    </g>
+    <g id="Asset / Tennis" stroke="#5BC6CC" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+      <g id="Tennis Racket" fill="none">
+        <path id="Racket Frame" d="M1116.97 722.78 L1125 714.75 C1127.11 712.64 1124.87 707.6 1125.55 704.4 A13.53 12.41 -45 1 1 1138.6 717.45 C1135.4 718.13 1130.36 715.89 1128.25 718 L1120.22 726.03 A0.87 0.87 -45 0 1 1118.99 726.03 L1116.97 724.01 A0.87 0.87 -45 0 1 1116.97 722.78 Z"/>
+        <ellipse id="String Bed Rim" cx="1138.48" cy="704.52" rx="10.24" ry="9.25" transform="rotate(-45 1138.48 704.52)"/>
+        <g id="Racket Strings" stroke-width="1.15">
+          <line x1="1128.86" y1="707.12" x2="1141.07" y2="694.9"/>
+          <line x1="1131.23" y1="711.77" x2="1145.72" y2="697.28"/>
+          <line x1="1135.88" y1="714.14" x2="1148.1" y2="701.93"/>
+          <line x1="1129.16" y1="702.58" x2="1140.42" y2="713.84"/>
+          <line x1="1131.94" y1="697.98" x2="1145.02" y2="711.06"/>
+          <line x1="1136.53" y1="695.21" x2="1147.79" y2="706.47"/>
+        </g>
+        <line id="Grip Collar Lower" x1="1121.84" y1="717.91" x2="1125.09" y2="721.16"/>
+        <line id="Grip Collar Upper" x1="1123.69" y1="716.07" x2="1126.93" y2="719.31"/>
+      </g>
+      <g id="Tennis Ball">
+        <circle id="Ball Body" cx="1129.84" cy="696.21" r="4.22" fill="#FFFFFF"/>
+        <path id="Ball Seam" d="M1125.81 695.72 C1128.36 695.34 1131.32 697.08 1133.88 696.71" fill="none"/>
+      </g>
+    </g>
+    <g font-family="Roboto, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#5C6672" text-anchor="middle">
+      <text x="925" y="746">Back</text>
+      <text x="997" y="746">Calendar</text>
+      <text x="1062" y="746">Gym</text>
+      <text x="1134" y="746">Tennis</text>
+    </g>
+
+    <text x="896" y="788" font-family="Montserrat, 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#5BC6CC">KEY DIMENSIONS</text>
+    <line x1="896" y1="798" x2="1160" y2="798" stroke="#D8DEE6" stroke-width="1"/>
+    <g font-family="Roboto, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#262626">
+      <text x="896" y="820">Content Horizontal Margin</text><text x="1160" y="820" text-anchor="end" fill="#5C6672">28 px</text>
+      <text x="896" y="841">Banner Border / Radius</text><text x="1160" y="841" text-anchor="end" fill="#5C6672">2 px dashed / 6 px</text>
+      <text x="896" y="862">Banner Inner Card Radius</text><text x="1160" y="862" text-anchor="end" fill="#5C6672">4 px (9 px inset)</text>
+      <text x="896" y="883">Bottom CTA Height / Radius</text><text x="1160" y="883" text-anchor="end" fill="#5C6672">60 px / 10 px top</text>
+    </g>
+  </g>
+</svg>

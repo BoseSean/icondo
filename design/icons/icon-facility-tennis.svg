@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <g id="Icon / Facility Tennis" stroke="#5BC6CC" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round">
+    <g id="Tennis Racket" fill="none">
+      <path id="Racket Frame" d="M2.24 41.61 L12.5 31.35 C15.2 28.65 12.34 22.21 13.2 18.13 A17.29 15.86 -45 1 1 29.87 34.8 C25.79 35.66 19.35 32.8 16.65 35.5 L6.39 45.76 A1.11 1.11 -45 0 1 4.82 45.76 L2.24 43.18 A1.11 1.11 -45 0 1 2.24 41.61 Z"/>
+      <ellipse id="String Bed Rim" cx="29.72" cy="18.28" rx="13.09" ry="11.82" transform="rotate(-45 29.72 18.28)"/>
+      <g id="Racket Strings" stroke-width="1.47">
+        <line x1="17.43" y1="21.6" x2="33.04" y2="5.99"/>
+        <line x1="20.47" y1="27.53" x2="38.97" y2="9.03"/>
+        <line x1="26.4" y1="30.57" x2="42.01" y2="14.96"/>
+        <line x1="17.82" y1="15.8" x2="32.2" y2="30.18"/>
+        <line x1="21.36" y1="9.92" x2="38.08" y2="26.64"/>
+        <line x1="27.24" y1="6.38" x2="41.62" y2="20.76"/>
+      </g>
+      <line id="Grip Collar Lower" x1="8.47" y1="35.38" x2="12.62" y2="39.53"/>
+      <line id="Grip Collar Upper" x1="10.82" y1="33.03" x2="14.97" y2="37.18"/>
+    </g>
+    <g id="Tennis Ball">
+      <circle id="Ball Body" cx="18.69" cy="7.66" r="5.39" fill="#FFFFFF"/>
+      <path id="Ball Seam" d="M13.53 7.03 C16.8 6.55 20.57 8.77 23.84 8.3" fill="none"/>
+    </g>
+  </g>
+</svg>

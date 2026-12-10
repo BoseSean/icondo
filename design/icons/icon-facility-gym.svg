@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <g id="Icon / Facility Gym" fill="none" stroke="#5BC6CC" stroke-width="1.71" stroke-linecap="round" stroke-linejoin="round">
+    <path id="Left Cap" d="M5.12 20.35 H3.7 A2.06 2.06 0 0 0 1.63 22.41 V25.59 A2.06 2.06 0 0 0 3.7 27.65 H5.12"/>
+    <rect id="Left Outer Plate" x="5.12" y="12.9" width="5.55" height="22.21" rx="2.62"/>
+    <rect id="Left Inner Plate" x="10.68" y="10.52" width="5.95" height="26.97" rx="2.93"/>
+    <rect id="Grip Bar" x="16.62" y="20.35" width="14.75" height="7.3"/>
+    <circle id="Grip Accent Dot" cx="20.99" cy="24" r="0.83" fill="#5BC6CC" stroke="none"/>
+    <line id="Grip Accent Line" x1="24.48" y1="24" x2="30.98" y2="24"/>
+    <rect id="Right Inner Plate" x="31.38" y="10.52" width="5.95" height="26.97" rx="2.93"/>
+    <rect id="Right Outer Plate" x="37.32" y="12.9" width="5.55" height="22.21" rx="2.62"/>
+    <path id="Right Cap" d="M42.88 20.35 H44.3 A2.06 2.06 0 0 1 46.37 22.41 V25.59 A2.06 2.06 0 0 1 44.3 27.65 H42.88"/>
+  </g>
+</svg>

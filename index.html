@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#FFFFFF" />
+  <title>Booking Successful - Gym | iCondo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="booking-body">
+  <div class="booking-screen" data-booking data-active-tab="gym">
+    <header class="screen-header">
+      <button type="button" class="back-button" data-action="back" aria-label="Go back">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <g stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="4.2" y1="12" x2="20.7" y2="12" />
+            <polyline points="11.95,3.25 3.7,12 11.95,20.75" />
+          </g>
+        </svg>
+      </button>
+
+      <div class="header-switcher">
+        <h1 class="header-title-wrap">
+          <button
+            type="button"
+            class="header-title-button selector-trigger"
+            data-action="toggle-facility-menu"
+            aria-haspopup="listbox"
+            aria-expanded="false"
+            aria-controls="facility-menu"
+            aria-label="Switch facility (gym or tennis)"
+          >
+            <span class="header-title-text" data-header-title>gym</span>
+          </button>
+        </h1>
+        <div
+          id="facility-menu"
+          class="dropdown-menu facility-menu"
+          role="listbox"
+          aria-label="Select facility"
+          data-facility-menu
+        >
+          <button
+            type="button"
+            class="dropdown-option"
+            role="option"
+            aria-selected="true"
+            data-facility-option="gym"
+          >
+            <span>gym</span>
+            <svg class="option-check" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <polyline points="3.2,8.3 6.5,11.6 12.8,4.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <button
+            type="button"
+            class="dropdown-option"
+            role="option"
+            aria-selected="false"
+            data-facility-option="tennis"
+          >
+            <span>tennis</span>
+            <svg class="option-check" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <polyline points="3.2,8.3 6.5,11.6 12.8,4.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="screen-content">
+      <section class="success-banner" aria-label="Booking confirmation">
+        <svg class="banner-border" fill="none" aria-hidden="true">
+          <rect
+            x="0"
+            y="0"
+            width="100%"
+            height="100%"
+            rx="6"
+            ry="6"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-dasharray="3.1 6.1"
+            stroke-linecap="round"
+          />
+        </svg>
+        <div class="banner-inner">
+          <p class="banner-heading">BOOKING SUCCESSFUL</p>
+          <p class="banner-subheading">Have Fun!</p>
+        </div>
+      </section>
+
+      <section class="info-section" aria-labelledby="booking-label">
+        <h2 id="booking-label" class="section-label">BOOKING</h2>
+        <div class="info-row">
+          <div class="info-icon" aria-hidden="true">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M8.15 5.25 H10.53 V3.67 A3.17 3.17 0 0 1 16.87 3.67 V5.25 H20.83 V3.67 A3.17 3.17 0 0 1 27.17 3.67 V5.25 H31.13 V3.67 A3.17 3.17 0 0 1 37.47 3.67 V5.25 H39.85 A4.75 4.75 0 0 1 44.6 10.01 V42.49 A4.75 4.75 0 0 1 39.85 47.25 H8.15 A4.75 4.75 0 0 1 3.4 42.49 V10.01 A4.75 4.75 0 0 1 8.15 5.25 Z M8.39 14.29 H39.61 A1.43 1.43 0 0 1 41.03 15.71 V42.25 A1.43 1.43 0 0 1 39.61 43.68 H8.39 A1.43 1.43 0 0 1 6.97 42.25 V15.71 A1.43 1.43 0 0 1 8.39 14.29 Z M13.7 3.04 H13.7 A1.43 1.43 0 0 1 15.13 4.46 V10.48 A1.43 1.43 0 0 1 13.7 11.91 H13.7 A1.43 1.43 0 0 1 12.27 10.48 V4.46 A1.43 1.43 0 0 1 13.7 3.04 Z M24 3.04 H24 A1.43 1.43 0 0 1 25.43 4.46 V10.48 A1.43 1.43 0 0 1 24 11.91 H24 A1.43 1.43 0 0 1 22.57 10.48 V4.46 A1.43 1.43 0 0 1 24 3.04 Z M34.3 3.04 H34.3 A1.43 1.43 0 0 1 35.73 4.46 V10.48 A1.43 1.43 0 0 1 34.3 11.91 H34.3 A1.43 1.43 0 0 1 32.87 10.48 V4.46 A1.43 1.43 0 0 1 34.3 3.04 Z"
+                fill="#5BC6CC"
+              />
+              <g fill="#5BC6CC">
+                <rect x="9.82" y="19.36" width="5.47" height="5.39" rx="0.52" />
+                <rect x="17.42" y="19.36" width="5.47" height="5.39" rx="0.52" />
+                <rect x="25.11" y="19.36" width="5.47" height="5.39" rx="0.52" />
+                <rect x="32.72" y="19.36" width="5.47" height="5.39" rx="0.52" />
+                <rect x="9.82" y="26.49" width="5.47" height="5.39" rx="0.52" />
+                <rect x="17.42" y="26.49" width="5.47" height="5.39" rx="0.52" />
+                <rect x="25.11" y="26.49" width="5.47" height="5.39" rx="0.52" />
+                <rect x="32.72" y="26.49" width="5.47" height="5.39" rx="0.52" />
+                <rect x="9.82" y="33.62" width="5.47" height="5.39" rx="0.52" />
+                <rect x="17.42" y="33.62" width="5.47" height="5.39" rx="0.52" />
+                <rect x="25.11" y="33.62" width="5.47" height="5.39" rx="0.52" />
+                <rect x="32.72" y="33.62" width="5.47" height="5.39" rx="0.52" />
+              </g>
+            </svg>
+          </div>
+          <div class="info-details">
+            <label class="info-line selector-trigger date-selector" aria-label="Select booking date">
+              <time datetime="2026-12-10" data-booking-date>Thu, 10 Dec 2026</time>
+              <input
+                type="date"
+                class="native-date-input"
+                data-date-input
+                value="2026-12-10"
+                aria-label="Booking date"
+              />
+            </label>
+
+            <div class="time-switcher">
+              <button
+                type="button"
+                class="info-line selector-trigger time-trigger"
+                data-action="toggle-time-menu"
+                aria-haspopup="listbox"
+                aria-expanded="false"
+                aria-controls="time-menu"
+                aria-label="Select booking time"
+              >
+                <span data-booking-time>07:00 PM - 08:00 PM</span>
+              </button>
+              <div
+                id="time-menu"
+                class="dropdown-menu time-menu"
+                role="listbox"
+                aria-label="Select booking time slot"
+                data-time-menu
+              ></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="info-section" aria-labelledby="facility-label">
+        <h2 id="facility-label" class="section-label">FACILITY</h2>
+        <div class="info-row">
+          <div class="info-icon" aria-hidden="true">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none" data-facility-icon="gym">
+              <g fill="none" stroke="#5BC6CC" stroke-width="1.71" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5.12 20.35 H3.7 A2.06 2.06 0 0 0 1.63 22.41 V25.59 A2.06 2.06 0 0 0 3.7 27.65 H5.12" />
+                <rect x="5.12" y="12.9" width="5.55" height="22.21" rx="2.62" />
+                <rect x="10.68" y="10.52" width="5.95" height="26.97" rx="2.93" />
+                <rect x="16.62" y="20.35" width="14.75" height="7.3" />
+                <circle cx="20.99" cy="24" r="0.83" fill="#5BC6CC" stroke="none" />
+                <line x1="24.48" y1="24" x2="30.98" y2="24" />
+                <rect x="31.38" y="10.52" width="5.95" height="26.97" rx="2.93" />
+                <rect x="37.32" y="12.9" width="5.55" height="22.21" rx="2.62" />
+                <path d="M42.88 20.35 H44.3 A2.06 2.06 0 0 1 46.37 22.41 V25.59 A2.06 2.06 0 0 1 44.3 27.65 H42.88" />
+              </g>
+            </svg>
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none" data-facility-icon="tennis" hidden>
+              <g stroke="#5BC6CC" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round">
+                <g fill="none">
+                  <path d="M2.24 41.61 L12.5 31.35 C15.2 28.65 12.34 22.21 13.2 18.13 A17.29 15.86 -45 1 1 29.87 34.8 C25.79 35.66 19.35 32.8 16.65 35.5 L6.39 45.76 A1.11 1.11 -45 0 1 4.82 45.76 L2.24 43.18 A1.11 1.11 -45 0 1 2.24 41.61 Z" />
+                  <ellipse cx="29.72" cy="18.28" rx="13.09" ry="11.82" transform="rotate(-45 29.72 18.28)" />
+                  <g stroke-width="1.47">
+                    <line x1="17.43" y1="21.6" x2="33.04" y2="5.99" />
+                    <line x1="20.47" y1="27.53" x2="38.97" y2="9.03" />
+                    <line x1="26.4" y1="30.57" x2="42.01" y2="14.96" />
+                    <line x1="17.82" y1="15.8" x2="32.2" y2="30.18" />
+                    <line x1="21.36" y1="9.92" x2="38.08" y2="26.64" />
+                    <line x1="27.24" y1="6.38" x2="41.62" y2="20.76" />
+                  </g>
+                  <line x1="8.47" y1="35.38" x2="12.62" y2="39.53" />
+                  <line x1="10.82" y1="33.03" x2="14.97" y2="37.18" />
+                </g>
+                <g>
+                  <circle cx="18.69" cy="7.66" r="5.39" fill="#FFFFFF" />
+                  <path d="M13.53 7.03 C16.8 6.55 20.57 8.77 23.84 8.3" fill="none" />
+                </g>
+              </g>
+            </svg>
+          </div>
+          <div class="info-details">
+            <p class="info-line" data-facility-name>gym</p>
+            <p
+              class="info-line slot-editable"
+              data-slot-editable
+              contenteditable="true"
+              spellcheck="false"
+              role="textbox"
+              aria-label="Gym slot"
+            >slot 1</p>
+            <p class="info-line" data-slot-static hidden>court 1</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="edit-bar" data-edit-bar aria-label="Slot editing controls">
+      <button type="button" class="edit-bar-button edit-bar-done" data-action="done-editing">Done</button>
+    </div>
+
+    <div class="status-toast" role="status" aria-live="polite" data-toast></div>
+
+    <footer class="screen-footer">
+      <button type="button" class="cta-button" data-action="add-to-calendar">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path
+            fill-rule="evenodd"
+            clip-rule="evenodd"
+            d="M6.85 5.25 H8.22 V4.33 A1.83 1.83 0 0 1 11.88 4.33 V5.25 H14.17 V4.33 A1.83 1.83 0 0 1 17.83 4.33 V5.25 H20.12 V4.33 A1.83 1.83 0 0 1 23.78 4.33 V5.25 H25.15 A2.75 2.75 0 0 1 27.9 7.99 V26.76 A2.75 2.75 0 0 1 25.15 29.5 H6.85 A2.75 2.75 0 0 1 4.1 26.76 V7.99 A2.75 2.75 0 0 1 6.85 5.25 Z M6.98 10.46 H25.02 A0.82 0.82 0 0 1 25.84 11.29 V26.62 A0.82 0.82 0 0 1 25.02 27.44 H6.98 A0.82 0.82 0 0 1 6.16 26.62 V11.29 A0.82 0.82 0 0 1 6.98 10.46 Z M10.05 3.96 H10.05 A0.82 0.82 0 0 1 10.87 4.79 V8.27 A0.82 0.82 0 0 1 10.05 9.09 H10.05 A0.82 0.82 0 0 1 9.23 8.27 V4.79 A0.82 0.82 0 0 1 10.05 3.96 Z M16 3.96 H16 A0.82 0.82 0 0 1 16.82 4.79 V8.27 A0.82 0.82 0 0 1 16 9.09 H16 A0.82 0.82 0 0 1 15.18 8.27 V4.79 A0.82 0.82 0 0 1 16 3.96 Z M21.95 3.96 H21.95 A0.82 0.82 0 0 1 22.77 4.79 V8.27 A0.82 0.82 0 0 1 21.95 9.09 H21.95 A0.82 0.82 0 0 1 21.13 8.27 V4.79 A0.82 0.82 0 0 1 21.95 3.96 Z"
+            fill="currentColor"
+          />
+          <g fill="currentColor">
+            <rect x="7.81" y="13.39" width="3.16" height="3.11" rx="0.3" />
+            <rect x="12.2" y="13.39" width="3.16" height="3.11" rx="0.3" />
+            <rect x="16.64" y="13.39" width="3.16" height="3.11" rx="0.3" />
+            <rect x="21.03" y="13.39" width="3.16" height="3.11" rx="0.3" />
+            <rect x="7.81" y="17.51" width="3.16" height="3.11" rx="0.3" />
+            <rect x="12.2" y="17.51" width="3.16" height="3.11" rx="0.3" />
+            <rect x="16.64" y="17.51" width="3.16" height="3.11" rx="0.3" />
+            <rect x="21.03" y="17.51" width="3.16" height="3.11" rx="0.3" />
+            <rect x="7.81" y="21.63" width="3.16" height="3.11" rx="0.3" />
+            <rect x="12.2" y="21.63" width="3.16" height="3.11" rx="0.3" />
+            <rect x="16.64" y="21.63" width="3.16" height="3.11" rx="0.3" />
+            <rect x="21.03" y="21.63" width="3.16" height="3.11" rx="0.3" />
+          </g>
+        </svg>
+        <span class="cta-label">add to calendar</span>
+      </button>
+    </footer>
+  </div>
+
+  <div class="screen-controls" aria-label="Page actions">
+    <span class="screen-controls-hint" data-controls-hint>Tap title, date, time, or slot</span>
+    <div class="screen-controls-actions">
+      <button type="button" class="screen-reset-button" data-action="reset" hidden>Reset</button>
+      <button type="button" class="screen-export-button" data-action="export-image">Export PNG</button>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
