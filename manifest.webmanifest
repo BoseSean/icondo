@@ -1,0 +1,33 @@
+{
+  "id": "/icondo/",
+  "name": "iCondo Booking",
+  "short_name": "iCondo",
+  "description": "iCondo facility booking confirmation (gym / tennis)",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFFFFF",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "Gym booking",
+      "short_name": "Gym",
+      "url": "./#gym",
+      "icons": [{ "src": "icons/shortcut-gym.png", "sizes": "96x96", "type": "image/png" }]
+    },
+    {
+      "name": "Tennis booking",
+      "short_name": "Tennis",
+      "url": "./#tennis",
+      "icons": [{ "src": "icons/shortcut-tennis.png", "sizes": "96x96", "type": "image/png" }]
+    }
+  ]
+}
